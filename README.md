@@ -1,4 +1,4 @@
-โปรเจคนี้ทำด้วย Python และ ใช้ UV จัดการ package
+###โปรเจคนี้ทำด้วย Python และ ใช้ UV จัดการ package
 
 
 https://www.python.org/
@@ -6,4 +6,4 @@ https://www.python.org/
 
 https://docs.astral.sh/uv/
 
-📌 ติดตามความคืบหน้าการพัฒนาได้ที่ CHANGELOG.md
+#📌 ติดตามความคืบหน้าการพัฒนาได้ที่ CHANGELOG.md
