@@ -18,8 +18,10 @@ if CHECK_SYSTEM == True :
 if CHECK_ADMIN == True :
   result_check_admin = is_admin()
   print(f"[bold italic cyan1]Run as administrator :",result_check_admin)
+  if result_check_admin == False :
+    print(f"[bold yellow]If not run with administrator privileges, it will not perform all its functions.")
 
-print("[bold yellow][MENU]")
+print("[bold white][MENU]")
 list_menu = ["[1] Telemetry",
             "[2] Remove AI APP",
             "[3] Remove Bloatware",
@@ -29,4 +31,4 @@ list_menu = ["[1] Telemetry",
             ]
 
 for i in list_menu:
-  print(f"[bold yellow]{i}")
+  print(f"[bold white]{i}")
