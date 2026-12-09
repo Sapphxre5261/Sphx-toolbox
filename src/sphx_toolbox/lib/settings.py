@@ -15,3 +15,4 @@ config = load_config()
 CHECK_ADMIN: str = config["app"]["check_admin"]
 CHECK_SYSTEM: str = config["app"]["check_system"]
 DEBUG: str = config["app"]["debug"]
+APP_VERSION: str = config["app"]["version"]

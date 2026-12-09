@@ -1,5 +1,5 @@
 from lib.system import is_admin
-from lib.settings import CHECK_ADMIN,CHECK_SYSTEM,DEBUG
+from lib.settings import CHECK_ADMIN,CHECK_SYSTEM,DEBUG,APP_VERSION
 from lib.check_system import PLATFORM,VERSION,EDITION,BUILD,OS_BUILD
 from Script.telemetry.disable_telemetry import test_reg
 import sys
@@ -9,7 +9,7 @@ from rich.console import Console
 console = Console()
 console.clear()
 
-print("[bold italic green]Sphx Toolbox")
+print(f"[bold italic green]Sphx Toolbox : [bold italic bright_cyan]version {APP_VERSION}")
 
 if CHECK_SYSTEM == True :
   # print(PLATFORM,VERSION,EDITION,BUILD,OS_BUILD)
