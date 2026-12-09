@@ -9,22 +9,10 @@ from rich.console import Console
 console = Console()
 console.clear()
 
-if CHECK_ADMIN == True :
-  try :
-    if is_admin():
-      if DEBUG == True :
-        print("[INFO] Admin Activate !")
-    else:
-      if DEBUG == True :
-        print("[INFO] Please run as Admin !")
-        wait = input('Enter to close ...')
-        sys.exit()
-  except Exception as e :
-    if DEBUG == True :
-      print("[Error] Check permission fails : ",e)
-
-
 print("[bold italic green]Sphx Toolbox")
 if CHECK_SYSTEM == True :
   # print(PLATFORM,VERSION,EDITION,BUILD,OS_BUILD)
   print(f"[bold italic blue]OS: {PLATFORM} {VERSION} {EDITION} {BUILD} {OS_BUILD}")
+  if CHECK_ADMIN == True :
+    result_check_admin = is_admin()
+    print(f"[bold italic cyan1]Run as administrator :",result_check_admin)

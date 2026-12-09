@@ -1,4 +1,4 @@
 [app]
-check_admin = false
+check_admin = true
 check_system = true
 debug = true
