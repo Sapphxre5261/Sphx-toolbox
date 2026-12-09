@@ -10,9 +10,23 @@ console = Console()
 console.clear()
 
 print("[bold italic green]Sphx Toolbox")
+
 if CHECK_SYSTEM == True :
   # print(PLATFORM,VERSION,EDITION,BUILD,OS_BUILD)
   print(f"[bold italic blue]OS: {PLATFORM} {VERSION} {EDITION} {BUILD} {OS_BUILD}")
-  if CHECK_ADMIN == True :
-    result_check_admin = is_admin()
-    print(f"[bold italic cyan1]Run as administrator :",result_check_admin)
+
+if CHECK_ADMIN == True :
+  result_check_admin = is_admin()
+  print(f"[bold italic cyan1]Run as administrator :",result_check_admin)
+
+print("[bold yellow][MENU]")
+list_menu = ["[1] Telemetry",
+            "[2] Remove AI APP",
+            "[3] Remove Bloatware",
+            "[4] Service",
+            "[5] Tweak",
+            "[6] Cleaner"
+            ]
+
+for i in list_menu:
+  print(f"[bold yellow]{i}")
