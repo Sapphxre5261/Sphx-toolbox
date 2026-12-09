@@ -30,8 +30,8 @@ def get_telemetry_policy() -> int | None:
 #         return "UNKNOWN"
 
 
-policy = get_telemetry_policy()
+# policy = get_telemetry_policy()
 # diagtrack = get_diagtrack_status()
 
-print("AllowTelemetry policy:", policy)
+# print("AllowTelemetry policy:", policy)
 # print("DiagTrack service:", diagtrack)
