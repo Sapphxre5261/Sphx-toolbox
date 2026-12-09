@@ -12,10 +12,13 @@ STATE_APP = 0
 list_menu = ["[1] Telemetry",
               "[2] Remove AI APP",
               "[3] Remove Bloatware",
-              "[4] Service",
-              "[5] Tweak",
-              "[6] Cleaner"
+              "[4] Network",
+              "[5] Service",
+              "[6] Tweak",
+              "[7] Cleaner",
+              "[0] Exit"
             ]
+
 while True : 
   if STATE_APP == 0 :
 
@@ -30,9 +33,9 @@ while True :
 
     if CHECK_ADMIN == True :
       result_check_admin = is_admin()
-      print(f"[bold italic cyan1]Run as administrator :",result_check_admin)
+      print("[bold italic cyan1]Run as administrator :",result_check_admin)
       if result_check_admin == False :
-        print(f"[bold yellow]If not run with administrator privileges, it will not perform all its functions.")
+        print("[bold yellow]If not run with administrator privileges, it will not perform all its functions.")
 
     print("[bold white][MENU]")
 
@@ -43,5 +46,9 @@ while True :
     select_menu = IntPrompt.ask("[bold white]Select")
     # print(select_menu)
     if select_menu == 1 :
-      print("select telemetry mode")
+      console.clear()
       process_telemetry()
+    
+
+    if select_menu == 0 :
+      sys.exit()
