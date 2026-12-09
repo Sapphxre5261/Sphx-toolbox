@@ -42,9 +42,22 @@ def get_windows_info() -> dict[str, str | int | None]:
   return info
 
 
-if __name__ == "__main__":
-  data = get_windows_info()
-  for k, v in data.items():
-    print(f"{k}: {v}")
+# if __name__ == "__main__":
+#   data = get_windows_info()
+#   print(data)
+#   # for k, v in data.items():
+#   #   print(f"{k}: {v}")
 
-    
+data = get_windows_info()
+# print(data)
+
+PLATFORM: str = data['platform']
+VERSION: str = data['release']
+EDITION: str = data['edition_id']
+BUILD: str = data['display_version']
+OS_BUILD: str = data['build']
+# print(PLATFORM)
+# print(VERSION)
+# print(EDITION)
+# print(BUILD)
+# print(OS_BUILD)

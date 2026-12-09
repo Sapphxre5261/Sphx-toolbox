@@ -1,23 +1,25 @@
-import ctypes
+from lib.system import is_admin
+from lib.settings import CHECK_ADMIN,CHECK_SYSTEM,DEBUG
+from lib.check_system import PLATFORM,VERSION,EDITION,BUILD,OS_BUILD
+from Script.telemetry.disable_telemetry import test_reg
 import sys
 
-from Script.telemetry.disable_telemetry import test_reg
+if CHECK_ADMIN == True :
+  try :
+    if is_admin():
+      if DEBUG == True :
+        print("[INFO] Admin Activate !")
+    else:
+      if DEBUG == True :
+        print("[INFO] Please run as Admin !")
+        wait = input('Enter to close ...')
+        sys.exit()
+  except Exception as e :
+    if DEBUG == True :
+      print("[Error] Check permission fails : ",e)
 
-
-def is_admin() -> bool:
-  if sys.platform != "win32":
-    return False
-  try:
-    return bool(ctypes.windll.shell32.IsUserAnAdmin())
-  except AttributeError:
-    return False
-
-
-# if __name__ == "__main__":
-#   if is_admin():
-#     print("กำลังรันด้วยสิทธิ์ Administrator")
-#   else:
-#     print("ยังไม่ได้เปิดด้วยสิทธิ์ Administrator")
-
-
-# test_reg()
+if CHECK_SYSTEM == True :
+  try :
+    pass
+  except :
+    pass
