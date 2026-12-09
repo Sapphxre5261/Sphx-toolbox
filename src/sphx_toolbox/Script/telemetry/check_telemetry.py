@@ -13,25 +13,3 @@ def get_telemetry_policy() -> int | None:
     except OSError:
         return None
 
-
-# def get_diagtrack_status() -> str:
-#     try:
-#         result = subprocess.run(
-#             ["sc", "query", "DiagTrack"],
-#             capture_output=True,
-#             text=True,
-#             check=False,
-#         )
-#         for line in result.stdout.splitlines():
-#             if "STATE" in line:
-#                 return line.strip()
-#         return "UNKNOWN"
-#     except OSError:
-#         return "UNKNOWN"
-
-
-# policy = get_telemetry_policy()
-# diagtrack = get_diagtrack_status()
-
-# print("AllowTelemetry policy:", policy)
-# print("DiagTrack service:", diagtrack)
