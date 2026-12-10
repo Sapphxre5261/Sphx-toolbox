@@ -43,7 +43,7 @@ while True :
     for i in list_menu:
       print(f"[bold white]{i}")
     
-    select_menu = IntPrompt.ask("[bold white]Select")
+    select_menu = IntPrompt.ask("[bold green]Select")
     # print(select_menu)
     if select_menu == 1 :
       console.clear()

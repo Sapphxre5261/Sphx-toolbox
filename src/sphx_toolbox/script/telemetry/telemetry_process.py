@@ -25,12 +25,16 @@ def process_telemetry():
             else:
                 print(f"[bold cyan1]Diagtrack: [bold red]OFF")
 
-        selec = IntPrompt.ask("[bold white]Select")
+
+        print("[bold white]MENU")
+        print("[bold white][1] Disable or Enable Telemetry")
+        print("[bold white][2] Disable or Enable Diagtrack")
+        print("[bold white][0] Back to Menu")
+
+        selec = IntPrompt.ask("[bold green]Select")
 
 
-        print("MENU")
-        print("[1] Disable or Enable Telemetry")
-        print("[2] Disable or Enable Diagtrack")
+
 
         if selec == 0 :
             return
