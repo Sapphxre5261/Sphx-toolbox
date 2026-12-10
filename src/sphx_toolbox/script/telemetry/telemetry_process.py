@@ -6,7 +6,7 @@ from rich.prompt import Confirm, IntPrompt, Prompt
 from rich.console import Console
 console = Console()
 from script.telemetry.telemetry_settings import enable_telemetry_policy,disable_telemetry_policy
-from script.telemetry.diagtrack_settings import set_diagtrack_start_type
+from script.telemetry.diagtrack_settings import set_diagtrack_start_type,START_DISABLED,START_AUTO,START_MANUAL
 
 def disable_or_enable_telemetry_process():
     print("[bold white]MENU")
@@ -39,10 +39,12 @@ def disable_or_ennable_diagtrack_process():
     select = IntPrompt.ask("[bold green]Select")
 
     if select == 1:
+        set_diagtrack_start_type(START_DISABLED,stop_service=True)
         print("Disable Success")
         wait = input("Restart to take effect")
         
     if select ==2 :
+        set_diagtrack_start_type(START_MANUAL,stop_service=True)
         print("Enable Success")
         wait = input("Restart to take effect")
 
