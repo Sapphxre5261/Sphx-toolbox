@@ -14,5 +14,11 @@ KNOWN = {
     "9.9.9.9": "Quad9",
 }
 
-for ip in dict.fromkeys(dns_list):
-    print(ip, "->", KNOWN.get(ip, "ISP / Router / อื่นๆ"))
+def get_dns():
+    for ip in dict.fromkeys(dns_list):
+        DNS = KNOWN.get(ip, "ISP / Router / อื่นๆ")
+        print(ip, "->", DNS)
+
+        return DNS
+
+# print(get_dns())
