@@ -3,41 +3,88 @@ from script.telemetry.check_diagtrack import get_diagtrack_start_type
 from rich import print 
 from rich.console import Console
 from rich.prompt import Confirm, IntPrompt, Prompt
+from rich.console import Console
+console = Console()
+
+def disable_or_enable_telemetry_process():
+    print("[bold white]MENU")
+    print("[bold white][1] Disable Telemetry")
+    print("[bold white][2] Enable Telemetry")
+    print("[bold white][0] Back")
+
+    select = IntPrompt.ask("[bold green]Select")
+
+    if select == 1:
+        print("Disable Success")
+        wait = input("Enter to close ..")
+        
+    if select ==2 :
+        print("Enable Success")
+        wait = input("Enter to close ..")
+
+    if select == 0 :
+        return
+
+
+def disable_or_ennable_diagtrack_process():
+    print("[bold white]MENU")
+    print("[bold white][1] Disable Diagtrack")
+    print("[bold white][2] Enable Diagtrack")
+    print("[bold white][0] Back")
+
+    select = IntPrompt.ask("[bold green]Select")
+
+    if select == 1:
+        print("Disable Success")
+        wait = input("Enter to close ..")
+        
+    if select ==2 :
+        print("Enable Success")
+        wait = input("Enter to close ..")
+
+    if select == 0 :
+        return
 
 def process_telemetry():
-    print("[bold cyan1]TELEMETRY SETTINGS")
-    STATE_TELEMETRY =0
-    if STATE_TELEMETRY == 0 :
-        STATUS_TELEMETRY = get_telemetry_policy()
-        if STATE_TELEMETRY > 0 :
-            print(f"[bold cyan1]AllowTelemetry: [bold green]ON")
-        else :
-            print(f"[bold cyan1]AllowTelemetry: [bold red]OFF")
+    while True:
+        print("[bold cyan1]TELEMETRY SETTINGS")
+        STATE_TELEMETRY =0
+        if STATE_TELEMETRY == 0 :
+            STATUS_TELEMETRY = get_telemetry_policy()
+            if STATE_TELEMETRY > 0 :
+                print(f"[bold cyan1]AllowTelemetry: [bold green]ON")
+            else :
+                print(f"[bold cyan1]AllowTelemetry: [bold red]OFF")
 
 
-        STATUS_DIAGTRACK = get_diagtrack_start_type()
-        # print(type(STATUS_DIAGTRACK))
-        if STATUS_DIAGTRACK is None :
-            print(f"[bold cyan1]Diagtrack: [bold red]Service not found!")
-        else :
-            if STATUS_DIAGTRACK > 0 :
-                print(f"[bold cyan1]Diagtrack: [bold green]ON")
-            else:
-                print(f"[bold cyan1]Diagtrack: [bold red]OFF")
+            STATUS_DIAGTRACK = get_diagtrack_start_type()
+            # print(type(STATUS_DIAGTRACK))
+            if STATUS_DIAGTRACK is None :
+                print(f"[bold cyan1]Diagtrack: [bold red]Service not found!")
+            else :
+                if STATUS_DIAGTRACK > 0 :
+                    print(f"[bold cyan1]Diagtrack: [bold green]ON")
+                else:
+                    print(f"[bold cyan1]Diagtrack: [bold red]OFF")
 
 
-        print("[bold white]MENU")
-        print("[bold white][1] Disable or Enable Telemetry")
-        print("[bold white][2] Disable or Enable Diagtrack")
-        print("[bold white][0] Back to Menu")
+            print("[bold white]MENU")
+            print("[bold white][1] Disable or Enable Telemetry")
+            print("[bold white][2] Disable or Enable Diagtrack")
+            print("[bold white][0] Back")
 
-        selec = IntPrompt.ask("[bold green]Select")
-
-
+            select = IntPrompt.ask("[bold green]Select")
 
 
-        if selec == 0 :
-            return
+            if select == 1:
+                console.clear()
+                disable_or_enable_telemetry_process()
+                console.clear()
+                
+
+
+            if select == 0 :
+                return
 
     
 
