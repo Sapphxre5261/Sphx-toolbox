@@ -5,6 +5,7 @@ from rich.console import Console
 from rich.prompt import Confirm, IntPrompt, Prompt
 from rich.console import Console
 console = Console()
+from script.telemetry.telemetry_settings import enable_telemetry_policy,disable_telemetry_policy
 
 def disable_or_enable_telemetry_process():
     print("[bold white]MENU")
@@ -16,11 +17,13 @@ def disable_or_enable_telemetry_process():
 
     if select == 1:
         print("Disable Success")
-        wait = input("Enter to close ..")
+        disable_or_enable_telemetry_process()
+        wait = input("Restart to take effect")
         
     if select ==2 :
         print("Enable Success")
-        wait = input("Enter to close ..")
+        enable_telemetry_policy()
+        wait = input("Restart to take effect")
 
     if select == 0 :
         return
@@ -36,11 +39,11 @@ def disable_or_ennable_diagtrack_process():
 
     if select == 1:
         print("Disable Success")
-        wait = input("Enter to close ..")
+        wait = input("Restart to take effect")
         
     if select ==2 :
         print("Enable Success")
-        wait = input("Enter to close ..")
+        wait = input("Restart to take effect")
 
     if select == 0 :
         return

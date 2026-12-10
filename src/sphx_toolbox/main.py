@@ -9,7 +9,7 @@ from script.telemetry.telemetry_process import process_telemetry
 
 console = Console()
 STATE_APP = 0
-list_menu = ["[1] Telemetry",
+list_menu = ["[1] Telemetry & Diagtrack",
               "[2] Remove AI APP",
               "[3] Remove Bloatware",
               "[4] Network",
