@@ -10,15 +10,27 @@ def process_telemetry():
     if STATE_TELEMETRY == 0 :
         STATUS_TELEMETRY = get_telemetry_policy()
         if STATE_TELEMETRY > 0 :
-            print(f"[bold yellow]AllowTelemetry: [bold green]ON")
+            print(f"[bold cyan1]AllowTelemetry: [bold green]ON")
         else :
-            print(f"[bold yellow]AllowTelemetry: [bold red]OFF")
+            print(f"[bold cyan1]AllowTelemetry: [bold red]OFF")
 
 
         STATUS_DIAGTRACK = get_diagtrack_start_type()
-        print(f"[bold yellow]Diagtrack: ",bool(STATUS_DIAGTRACK))
+        # print(type(STATUS_DIAGTRACK))
+        if STATUS_DIAGTRACK is None :
+            print(f"[bold cyan1]Diagtrack: [bold red]Service not found!")
+        else :
+            if STATUS_DIAGTRACK > 0 :
+                print(f"[bold cyan1]Diagtrack: [bold green]ON")
+            else:
+                print(f"[bold cyan1]Diagtrack: [bold red]OFF")
 
         selec = IntPrompt.ask("[bold white]Select")
+
+
+        print("MENU")
+        print("[1] Disable or Enable Telemetry")
+        print("[2] Disable or Enable Diagtrack")
 
         if selec == 0 :
             return
