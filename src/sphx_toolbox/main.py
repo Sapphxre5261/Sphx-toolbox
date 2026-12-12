@@ -6,6 +6,7 @@ import sys
 from rich import print
 from rich.console import Console
 from script.telemetry.telemetry_process import process_telemetry
+from script.network.process_network import process_network
 
 console = Console()
 STATE_APP = 0
@@ -48,6 +49,11 @@ while True :
     if select_menu == 1 :
       console.clear()
       process_telemetry()
+
+    if select_menu == 4:
+      console.clear()
+      process_network()
+
     
 
     if select_menu == 0 :

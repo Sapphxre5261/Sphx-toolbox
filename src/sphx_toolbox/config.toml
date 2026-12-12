@@ -3,3 +3,11 @@ version = "1.0"
 check_admin = true
 check_system = true
 debug = true
+
+[menu]
+ai = true
+bloatware = true
+network = true
+service = true
+telemetry = true
+tweak = true

@@ -17,7 +17,7 @@ KNOWN = {
 def get_dns():
     for ip in dict.fromkeys(dns_list):
         DNS = KNOWN.get(ip, "ISP / Router / อื่นๆ")
-        print(ip, "->", DNS)
+        # print(ip, "->", DNS)
 
         return DNS
 

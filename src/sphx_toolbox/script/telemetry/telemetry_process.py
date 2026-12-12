@@ -3,7 +3,6 @@ from script.telemetry.check_diagtrack import get_diagtrack_start_type
 from rich import print 
 from rich.console import Console
 from rich.prompt import Confirm, IntPrompt, Prompt
-from rich.console import Console
 console = Console()
 from script.telemetry.telemetry_settings import enable_telemetry_policy,disable_telemetry_policy
 from script.telemetry.diagtrack_settings import set_diagtrack_start_type,START_DISABLED,START_AUTO,START_MANUAL
@@ -53,7 +52,7 @@ def disable_or_ennable_diagtrack_process():
 
 def process_telemetry():
     while True:
-        print("[bold cyan1]TELEMETRY SETTINGS")
+        print("[bold cyan1][TELEMETRY SETTINGS]")
         STATE_TELEMETRY =0
         if STATE_TELEMETRY == 0 :
             STATUS_TELEMETRY = get_telemetry_policy()
