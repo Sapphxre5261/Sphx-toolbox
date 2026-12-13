@@ -11,12 +11,9 @@ from script.network.process_network import process_network
 console = Console()
 STATE_APP = 0
 list_menu = ["[1] Telemetry & Diagtrack",
-              "[2] Remove AI APP",
-              "[3] Remove Bloatware",
-              "[4] Network",
-              "[5] Service",
-              "[6] Tweak",
-              "[7] Cleaner",
+              "[2] Network",
+              "[3] Service",
+              "[4] Cleaner",
               "[0] Exit"
             ]
 
