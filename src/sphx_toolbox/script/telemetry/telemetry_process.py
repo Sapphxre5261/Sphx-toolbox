@@ -3,10 +3,10 @@ from script.telemetry.check_diagtrack import get_diagtrack_start_type
 from rich import print 
 from rich.console import Console
 from rich.prompt import Confirm, IntPrompt, Prompt
-console = Console()
 from script.telemetry.telemetry_settings import enable_telemetry_policy,disable_telemetry_policy
 from script.telemetry.diagtrack_settings import set_diagtrack_start_type,START_DISABLED,START_AUTO,START_MANUAL
 
+console = Console()
 def disable_or_enable_telemetry_process():
     print("[bold white]MENU")
     print("[bold white][1] Disable Telemetry")
